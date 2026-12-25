@@ -1,8 +1,41 @@
 <div align="center">
 
-# HACKGUT*
+```text
+     ''''""""""^YYY0bqqqq___,
+                         '""^Y88qq__
+               ___________________"Y8p
+     __,ooOYYY"""""""""""""""""""YY/b
+.'"'''                 .___pppp88888O,        .
+                  __pp88PY"""'        8p,       ':-_
+             ._pdP""'                 _888qqqqqq___'"~_
+          _oY""                     p88P"""""""Y888qp_|Y_
+       .""                        _88"             ""888qq,
+                                  d8"                  "888_
+                                 :88                    '"Y8q_
+                                 '88,                       "P"
+                                  88q,
+                                   O88_,
+                                    "888qq_______,
+                                       ""Y888888888888qpq__,
+                                                   ''"^88q/Y0q_
+                                                         "Yq_ "Oq,
+                                                           'Oq, 'O_
+                                                             "q,  "(
+                                                              "b   )
+                                                               ),
+                                                                \
+                                                                |
+                                                                 '
+██╗  ██╗ █████╗  ██████╗██╗  ██╗ ██████╗ ██╗   ██╗████████╗
+██║  ██║██╔══██╗██╔════╝██║ ██╔╝██╔════╝ ██║   ██║╚══██╔══╝
+███████║███████║██║     █████╔╝ ██║  ███╗██║   ██║   ██║
+██╔══██║██╔══██║██║     ██╔═██╗ ██║   ██║██║   ██║   ██║
+██║  ██║██║  ██║╚██████╗██║  ██╗╚██████╔╝╚██████╔╝   ██║
+╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝ ╚═════╝  ╚═════╝    ╚═╝
+hackgut@kali:~$ Designer · Developer · AI Enthusiast
+```
 
-### Designer · Developer · AI Enthusiast
+![Kali blue](https://img.shields.io/badge/Kali_blue-%231793D1-1793D1?style=flat-square&logo=kalilinux&logoColor=white)
 
 **Palermo, Italy — building dark, premium digital products.**
 
@@ -13,6 +46,56 @@
 [![Telegram](https://img.shields.io/badge/Telegram-%40HKGUT-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/HKGUT)
 
 </div>
+
+<details>
+<summary><strong>Terminal banner — Node code (Kali blue #1793D1)</strong></summary>
+
+```js
+// Hackgut — Kali terminal banner (Node)
+// Dragon ASCII · blu originale Kali #1793D1 · prompt blu
+const blue = '\x1b[38;2;23;147;209m';
+const white = '\x1b[1;37m';
+const reset = '\x1b[0m';
+
+console.log(blue + String.raw`
+     ''''""""""^YYY0bqqqq___,
+                         '""^Y88qq__
+               ___________________"Y8p
+     __,ooOYYY"""""""""""""""""""YY/b
+.'"'''                 .___pppp88888O,        .
+                  __pp88PY"""'        8p,       ':-_
+             ._pdP""'                 _888qqqqqq___'"~_
+          _oY""                     p88P"""""""Y888qp_|Y_
+       .""                        _88"             ""888qq,
+                                  d8"                  "888_
+                                 :88                    '"Y8q_
+                                 '88,                       "P"
+                                  88q,
+                                   O88_,
+                                    "888qq_______,
+                                       ""Y888888888888qpq__,
+                                                   ''"^88q/Y0q_
+                                                         "Yq_ "Oq,
+                                                           'Oq, 'O_
+                                                             "q,  "(
+                                                              "b   )
+                                                               ),
+                                                                \
+                                                                |
+                                                                 '
+` + reset);
+console.log(white + String.raw`
+██╗  ██╗ █████╗  ██████╗██╗  ██╗ ██████╗ ██╗   ██╗████████╗
+██║  ██║██╔══██╗██╔════╝██║ ██╔╝██╔════╝ ██║   ██║╚══██╔══╝
+███████║███████║██║     █████╔╝ ██║  ███╗██║   ██║   ██║
+██╔══██║██╔══██║██║     ██╔═██╗ ██║   ██║██║   ██║   ██║
+██║  ██║██║  ██║╚██████╗██║  ██╗╚██████╔╝╚██████╔╝   ██║
+╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝ ╚═════╝  ╚═════╝    ╚═╝
+` + reset);
+console.log(blue + 'hackgut@kali' + reset + ':~$ Designer · Developer · AI Enthusiast');
+```
+
+</details>
 
 ---
 
@@ -51,19 +134,21 @@
   <img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=1793D1" alt="Kali Linux">
 </p>
 
-## GitHub activity
+## GitHub activity — official
 
-Snapshot **24 Dec 2026** (declared, not live-fetched):
+Official contribution calendar: **[github.com/Hackergut](https://github.com/Hackergut?tab=overview)** — the native GitHub calendar on the profile is the official, always-current source.
 
-- **3,264** contributions · **200** active days
-- Longest streak **58 days** · best day **165** contributions
-- **60** followers · **22** public repos
-- Achievements: Pull Shark ×3 · Pair Extraordinaire ×2 · Quickdraw
+Exact snapshot **24 Dec 2026** (declared, not live-fetched):
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hackergut&show_icons=true&theme=dark&hide_border=true&bg_color=0d0d10&title_color=FF462E&text_color=a1a1a1&icon_color=FF462E" width="49%" alt="Hackergut GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hackergut&layout=compact&theme=dark&hide_border=true&bg_color=0d0d10&title_color=FF462E&text_color=a1a1a1" width="49%" alt="Hackergut top languages">
-</p>
+| Metric | Value |
+|---|---|
+| Contributions | **3,264** |
+| Active days | **200** |
+| Longest streak | **58 days** |
+| Best day | **165 contributions** |
+| Followers | **60** |
+| Public repos | **22** |
+| Achievements | Pull Shark ×3 · Pair Extraordinaire ×2 · Quickdraw |
 
 ## Hire me
 
