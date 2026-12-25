@@ -14,6 +14,55 @@ I enjoy turning complex ideas into simple, reliable, and beautiful solutions thr
 </p>
 
 ---
+## 🔥 GitHub Streak Stats
+
+<p align="center">
+  <a href="https://github.com/Hackergut">
+    <img
+      src="https://github-readme-streak-stats.herokuapp.com/?user=Hackergut&theme=github-dark&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=39d353&currStreakLabel=39d353&sideNums=ffffff&currStreakNum=ffffff&sideLabels=8b949e&dates=8b949e"
+      width="100%"
+      alt="Hackergut GitHub streak statistics"
+    >
+  </a>
+</p>
+
+---
+
+## Contribution activity
+
+<div style="background-color: #0d1117; padding: 20px; border-radius: 8px;">
+  <p align="center">
+    <a href="https://github.com/Hackergut">
+      <img
+        src="./assets/contributions.svg"
+        width="100%"
+        alt="Hackergut GitHub contribution activity"
+      >
+    </a>
+  </p>
+</div>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/Hackergut">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=Hackergut&show_icons=true&theme=dark&count_private=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=39d353"
+      width="49%"
+      alt="Hackergut GitHub statistics"
+    >
+  </a>
+  <a href="https://github.com/Hackergut">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hackergut&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e"
+      width="49%"
+      alt="Hackergut top programming languages"
+    >
+  </a>
+</p>
+
+---
+---
 
 ## (HG® — 18) ● Open Source
 
@@ -115,25 +164,6 @@ Selected public repositories from [github.com/Hackergut](https://github.com/Hack
 - 🚀 Always learning, building, and experimenting with new technologies
 
 ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/Hackergut">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=Hackergut&show_icons=true&theme=dark&count_private=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=39d353"
-      width="49%"
-      alt="Hackergut GitHub statistics"
-    >
-  </a>
-  <a href="https://github.com/Hackergut">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hackergut&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e"
-      width="49%"
-      alt="Hackergut top programming languages"
-    >
-  </a>
-</p>
 
 ---
 
