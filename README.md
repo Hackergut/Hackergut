@@ -15,6 +15,66 @@ I enjoy turning complex ideas into simple, reliable, and beautiful solutions thr
 
 ---
 
+## (HG® — 18) ● Open Source
+
+### On GitHub\*
+
+Selected public repositories from [github.com/Hackergut](https://github.com/Hackergut).
+
+<p>
+  <a href="https://github.com/Hackergut">
+    <img src="https://avatars.githubusercontent.com/u/145765226?v=4" width="72" alt="Hackergut GitHub avatar">
+  </a>
+</p>
+
+### Contribution Activity\*
+
+**[@Hackergut](https://github.com/Hackergut) · 60 followers · 22 public repos · on GitHub since Sep 2023**
+
+<p>
+  <img src="https://img.shields.io/badge/followers-60-39d353?style=flat-square&logo=github&logoColor=white" alt="60 followers">
+  <img src="https://img.shields.io/badge/public%20repos-22-39d353?style=flat-square&logo=github&logoColor=white" alt="22 public repos">
+  <img src="https://img.shields.io/badge/on%20GitHub%20since-Sep%202023-39d353?style=flat-square&logo=github&logoColor=white" alt="On GitHub since Sep 2023">
+  <img src="https://img.shields.io/badge/snapshot-24%20Dec%202026-39d353?style=flat-square" alt="Snapshot 24 Dec 2026">
+</p>
+
+**● Snapshot · 24 Dec 2026**
+
+| Contributions in the last year | Active days | Longest streak | Current streak | Best day |
+| ---: | ---: | ---: | ---: | ---: |
+| **3,264** | **200** | **58 days**<br>ended 8 Jul 2026 | **2 days**<br>22–23 Dec 2026 | **165**<br>6 Dec 2026 |
+
+<p align="center">
+  <a href="https://github.com/Hackergut?tab=overview">
+    <img src="./assets/contributions.svg" width="100%" alt="Hackergut GitHub contribution activity — open the native contribution calendar">
+  </a>
+</p>
+
+<p align="center">
+  Jan&nbsp;&nbsp;Feb&nbsp;&nbsp;Mar&nbsp;&nbsp;Apr&nbsp;&nbsp;May&nbsp;&nbsp;Jun&nbsp;&nbsp;Jul&nbsp;&nbsp;Aug&nbsp;&nbsp;Sept&nbsp;&nbsp;Oct&nbsp;&nbsp;Nov&nbsp;&nbsp;Dec<br>
+  Mon · Wed · Fri · Less → More<br>
+  <a href="https://github.com/Hackergut?tab=overview"><strong>Open the native GitHub contribution calendar →</strong></a>
+</p>
+
+#### Achievements ●
+
+| Achievement | Count | What it means |
+| --- | :---: | --- |
+| 🏆 **Pull Shark** | **×3** | Opened pull requests that were merged |
+| 🏆 **Pair Extraordinaire** | **×2** | Co-authored commits in merged pull requests |
+| 🏆 **Quickdraw** | — | Closed an issue or pull request within 5 minutes |
+
+#### Recently pushed ●
+
+| Repository | Language | Stars | Last pushed |
+| --- | --- | :---: | --- |
+| [Hackergut/REFINED](https://github.com/Hackergut/REFINED) | TypeScript | — | 6 Dec 2026 |
+| [Hackergut/memefabric](https://github.com/Hackergut/memefabric) | — | — | 5 Nov 2026 |
+| [Hackergut/relative-new](https://github.com/Hackergut/relative-new) | JavaScript | — | 27 Oct 2026 |
+| [Hackergut/Hackergut](https://github.com/Hackergut/Hackergut) | TypeScript | ★ 1 | 6 Oct 2026 |
+
+---
+
 ## 🔥 GitHub Streak Stats
 
 <p align="center">
