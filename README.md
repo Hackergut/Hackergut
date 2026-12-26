@@ -13,20 +13,6 @@ I enjoy turning complex ideas into simple, reliable, and beautiful solutions thr
   </a>
 </p>
 
-## 🔥 GitHub Streak Stats
-
-<p align="center">
-  <a href="https://github.com/Hackergut">
-    <img
-      src="https://github-readme-streak-stats.herokuapp.com/?user=Hackergut&theme=github-dark&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=39d353&currStreakLabel=39d353&sideNums=ffffff&currStreakNum=ffffff&sideLabels=8b949e&dates=8b949e"
-      width="100%"
-      alt="Hackergut GitHub streak statistics"
-    >
-  </a>
-</p>
-
----
-
 ## (HG® — 18) ● Open Source
 
 ### On GitHub\*
@@ -84,6 +70,20 @@ Selected public repositories from [github.com/Hackergut](https://github.com/Hack
 | [Hackergut/memefabric](https://github.com/Hackergut/memefabric) | — | — | 5 Nov 2026 |
 | [Hackergut/relative-new](https://github.com/Hackergut/relative-new) | JavaScript | — | 27 Oct 2026 |
 | [Hackergut/Hackergut](https://github.com/Hackergut/Hackergut) | TypeScript | ★ 1 | 6 Oct 2026 |
+
+---
+
+## 🔥 GitHub Streak Stats
+
+<p align="center">
+  <a href="https://github.com/Hackergut">
+    <img
+      src="https://github-readme-streak-stats.herokuapp.com/?user=Hackergut&theme=github-dark&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=39d353&currStreakLabel=39d353&sideNums=ffffff&currStreakNum=ffffff&sideLabels=8b949e&dates=8b949e"
+      width="100%"
+      alt="Hackergut GitHub streak statistics"
+    >
+  </a>
+</p>
 
 ---
 
