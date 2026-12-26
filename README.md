@@ -14,55 +14,6 @@ I enjoy turning complex ideas into simple, reliable, and beautiful solutions thr
 </p>
 
 ---
-## 🔥 GitHub Streak Stats
-
-<p align="center">
-  <a href="https://github.com/Hackergut">
-    <img
-      src="https://github-readme-streak-stats.herokuapp.com/?user=Hackergut&theme=github-dark&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=39d353&currStreakLabel=39d353&sideNums=ffffff&currStreakNum=ffffff&sideLabels=8b949e&dates=8b949e"
-      width="100%"
-      alt="Hackergut GitHub streak statistics"
-    >
-  </a>
-</p>
-
----
-
-## Contribution activity
-
-<div style="background-color: #0d1117; padding: 20px; border-radius: 8px;">
-  <p align="center">
-    <a href="https://github.com/Hackergut">
-      <img
-        src="./assets/contributions.svg"
-        width="100%"
-        alt="Hackergut GitHub contribution activity"
-      >
-    </a>
-  </p>
-</div>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/Hackergut">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=Hackergut&show_icons=true&theme=dark&count_private=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=39d353"
-      width="49%"
-      alt="Hackergut GitHub statistics"
-    >
-  </a>
-  <a href="https://github.com/Hackergut">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hackergut&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e"
-      width="49%"
-      alt="Hackergut top programming languages"
-    >
-  </a>
-</p>
-
----
----
 
 ## (HG® — 18) ● Open Source
 
@@ -124,6 +75,25 @@ Selected public repositories from [github.com/Hackergut](https://github.com/Hack
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/Hackergut">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=Hackergut&show_icons=true&theme=dark&count_private=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=39d353"
+      width="49%"
+      alt="Hackergut GitHub statistics"
+    >
+  </a>
+  <a href="https://github.com/Hackergut">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hackergut&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e"
+      width="49%"
+      alt="Hackergut top programming languages"
+    >
+  </a>
+</p>
+
 ## 🔥 GitHub Streak Stats
 
 <p align="center">
@@ -138,22 +108,6 @@ Selected public repositories from [github.com/Hackergut](https://github.com/Hack
 
 ---
 
-## Contribution activity
-
-<div style="background-color: #0d1117; padding: 20px; border-radius: 8px;">
-  <p align="center">
-    <a href="https://github.com/Hackergut">
-      <img
-        src="./assets/contributions.svg"
-        width="100%"
-        alt="Hackergut GitHub contribution activity"
-      >
-    </a>
-  </p>
-</div>
-
----
-
 ## 👨‍💻 About Me
 
 - 💻 Software developer focused on modern web applications
@@ -162,8 +116,6 @@ Selected public repositories from [github.com/Hackergut](https://github.com/Hack
 - 🤖 Exploring AI-powered tools, automation, and intelligent applications
 - ⚡ Focused on performance, accessibility, and great developer experience
 - 🚀 Always learning, building, and experimenting with new technologies
-
----
 
 ---
 
@@ -208,7 +160,6 @@ Selected public repositories from [github.com/Hackergut](https://github.com/Hack
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js">
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer">
 </p>
 
 ### Backend & Databases
