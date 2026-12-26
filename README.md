@@ -13,6 +13,18 @@ I enjoy turning complex ideas into simple, reliable, and beautiful solutions thr
   </a>
 </p>
 
+## 🔥 GitHub Streak Stats
+
+<p align="center">
+  <a href="https://github.com/Hackergut">
+    <img
+      src="https://github-readme-streak-stats.herokuapp.com/?user=Hackergut&theme=github-dark&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=39d353&currStreakLabel=39d353&sideNums=ffffff&currStreakNum=ffffff&sideLabels=8b949e&dates=8b949e"
+      width="100%"
+      alt="Hackergut GitHub streak statistics"
+    >
+  </a>
+</p>
+
 ---
 
 ## (HG® — 18) ● Open Source
@@ -90,18 +102,6 @@ Selected public repositories from [github.com/Hackergut](https://github.com/Hack
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hackergut&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e"
       width="49%"
       alt="Hackergut top programming languages"
-    >
-  </a>
-</p>
-
-## 🔥 GitHub Streak Stats
-
-<p align="center">
-  <a href="https://github.com/Hackergut">
-    <img
-      src="https://github-readme-streak-stats.herokuapp.com/?user=Hackergut&theme=github-dark&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=39d353&currStreakLabel=39d353&sideNums=ffffff&currStreakNum=ffffff&sideLabels=8b949e&dates=8b949e"
-      width="100%"
-      alt="Hackergut GitHub streak statistics"
     >
   </a>
 </p>
