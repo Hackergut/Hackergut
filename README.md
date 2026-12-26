@@ -13,6 +13,14 @@ I enjoy turning complex ideas into simple, reliable, and beautiful solutions thr
   </a>
 </p>
 
+<p align="center">
+  <img src="./assets/hackgut-card.svg" width="100%" alt="HACKGUT — 3,264 contributions in the last year, 200 active days, longest streak 58 days. Snapshot 24 Dec 2026.">
+</p>
+
+<p align="center">
+  <a href="mailto:hackgut777@gmail.com"><strong>Hire Me</strong></a> · <strong>Available</strong> · <a href="https://hackgut-portfolio.vercel.app">View Work</a> · <a href="https://github.com/Hackergut?tab=overview">See the full GitHub activity</a>
+</p>
+
 ## (HG® — 18) ● Open Source
 
 ### On GitHub\*
