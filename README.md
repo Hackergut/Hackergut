@@ -197,6 +197,10 @@ I combine design and engineering to create complete digital products.
 
 ---
 
+**[VIGILA](https://github.com/Hackergut/VIGILA)** — open-core cybersecurity & GDPR website scanner · [Live site](https://vigila-tols-verc.vercel.app) · [Free scan](https://vigila-tols-verc.vercel.app/free-scan)
+
+---
+
 ## 🔗 Let's Connect
 
 I'm open to:
